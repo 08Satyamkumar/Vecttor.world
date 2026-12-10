@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaLinkedin, FaTwitter } from 'react-icons/fa';
+import { FaLinkedin, FaInstagram } from 'react-icons/fa';
 import { motion } from 'framer-motion';
 
 const TeamHero = () => {
@@ -35,7 +35,7 @@ const TeamHero = () => {
             <div className="aspect-[4/5] rounded-[2rem] overflow-hidden bg-gray-200">
               <img 
                 src="/satyam_ceo.png" 
-                alt="Satyam Kumar - Founder & Lead Full Stack and AI/ML" 
+                alt="Samrat (Satyam) Singh - Founder & Lead Full Stack and AI/ML" 
                 className="w-full h-full object-cover"
               />
             </div>
@@ -52,7 +52,7 @@ const TeamHero = () => {
               FOUNDER & LEAD FULL STACK AND AI/ML
             </div>
             <h2 className="text-[2.5rem] md:text-[3rem] font-display font-bold text-white mb-6 tracking-tight">
-              Satyam Kumar
+              Samrat (Satyam) Singh
             </h2>
             <p className="text-gray-400 text-[15px] md:text-[16px] leading-relaxed mb-10 max-w-lg">
               "At Vecttor.world, we don't just build software; we engineer growth. Our mission is to accelerate digital evolution by creating intelligent, scalable platforms that empower visionary businesses to lead in an AI-driven world."
@@ -60,11 +60,23 @@ const TeamHero = () => {
             
             {/* Social Links */}
             <div className="flex gap-4">
-              <a href="#linkedin" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#0077b5] transition-colors">
+              <a
+                href="https://www.linkedin.com/company/vecttor-world/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Vecttor World LinkedIn"
+                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#0077b5] transition-colors"
+              >
                 <FaLinkedin className="w-4 h-4" />
               </a>
-              <a href="#twitter" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#1DA1F2] transition-colors">
-                <FaTwitter className="w-4 h-4" />
+              <a
+                href="https://www.instagram.com/vecttorworld/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Vecttor World Instagram"
+                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-[#E1306C] transition-colors"
+              >
+                <FaInstagram className="w-4 h-4" />
               </a>
             </div>
           </div>

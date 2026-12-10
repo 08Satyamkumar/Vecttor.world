@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaInstagram, FaLinkedin, FaTwitter, FaFacebook } from 'react-icons/fa';
+import { FaInstagram, FaLinkedin } from 'react-icons/fa';
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -61,17 +61,23 @@ const Footer = () => {
 
             {/* Social Icons */}
             <div className="flex gap-3">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#0077b5] transition-colors text-white">
+              <a
+                href="https://www.linkedin.com/company/vecttor-world/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Vecttor World LinkedIn"
+                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#0077b5] transition-colors text-white"
+              >
                 <FaLinkedin className="w-4 h-4" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#E1306C] transition-colors text-white">
+              <a
+                href="https://www.instagram.com/vecttorworld/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Vecttor World Instagram"
+                className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#E1306C] transition-colors text-white"
+              >
                 <FaInstagram className="w-4 h-4" />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1DA1F2] transition-colors text-white">
-                <FaTwitter className="w-4 h-4" />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#1877F2] transition-colors text-white">
-                <FaFacebook className="w-4 h-4" />
               </a>
             </div>
           </div>
@@ -106,18 +112,29 @@ const Footer = () => {
               <h4 className="text-white font-bold mb-6 text-[15px]">Connect</h4>
               <ul className="space-y-4">
                 <li>
-                  <a href="#" className="text-gray-400 hover:text-white transition-colors text-[14px] flex items-center gap-1 group">
-                    Linkedin <ArrowUpRight className="w-3 h-3 text-gray-500 group-hover:text-white transition-colors" />
+                  <a
+                    href="https://www.linkedin.com/company/vecttor-world/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-400 hover:text-white transition-colors text-[14px] flex items-center gap-1 group"
+                  >
+                    LinkedIn <ArrowUpRight className="w-3 h-3 text-gray-500 group-hover:text-white transition-colors" />
                   </a>
                 </li>
                 <li>
-                  <a href="#" className="text-gray-400 hover:text-white transition-colors text-[14px] flex items-center gap-1 group">
+                  <a
+                    href="https://www.instagram.com/vecttorworld/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-400 hover:text-white transition-colors text-[14px] flex items-center gap-1 group"
+                  >
                     Instagram <ArrowUpRight className="w-3 h-3 text-gray-500 group-hover:text-white transition-colors" />
                   </a>
                 </li>
-                <li><a href="mailto:vector.ai09@gmail.com" className="text-gray-400 hover:text-white transition-colors text-[14px]">vector.ai09@gmail.com</a></li>
+                <li><a href="mailto:samrat@vecttor.world" className="text-gray-400 hover:text-white transition-colors text-[14px]">samrat@vecttor.world</a></li>
                 <li><a href="tel:+919217571488" className="text-gray-400 hover:text-white transition-colors text-[14px]">+91 9217571488</a></li>
                 <li><a href="tel:+919122135215" className="text-gray-400 hover:text-white transition-colors text-[14px]">+91 9122135215</a></li>
+                <li><a href="tel:+919973798413" className="text-gray-400 hover:text-white transition-colors text-[14px]">+91 9973798413</a></li>
               </ul>
             </div>
 

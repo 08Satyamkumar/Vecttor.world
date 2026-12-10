@@ -134,8 +134,8 @@ const ContactHero = () => {
                   </div>
                   <div>
                     <div className="text-gray-400 text-[11px] font-bold tracking-wider uppercase mb-1">Email Us</div>
-                    <a href="mailto:vector.ai09@gmail.com" className="block text-white text-[15px] font-medium hover:text-[#0054D2] transition-colors">
-                      vector.ai09@gmail.com
+                    <a href="mailto:samrat@vecttor.world" className="block text-white text-[15px] font-medium hover:text-[#0054D2] transition-colors">
+                      samrat@vecttor.world
                     </a>
                   </div>
                 </div>
@@ -153,6 +153,9 @@ const ContactHero = () => {
                     <a href="tel:+919122135215" className="block text-white text-[16px] font-bold hover:text-[#0054D2] transition-colors mt-1">
                       +91 9122135215
                     </a>
+                    <a href="tel:+919973798413" className="block text-white text-[16px] font-bold hover:text-[#0054D2] transition-colors mt-1">
+                      +91 9973798413
+                    </a>
                   </div>
                 </div>
 
@@ -164,7 +167,7 @@ const ContactHero = () => {
                   <div>
                     <div className="text-gray-400 text-[11px] font-bold tracking-wider uppercase mb-1">Visit Us</div>
                     <p className="text-white text-[15px] leading-relaxed pr-4 font-medium">
-                      Gaur Yamuna City, Greater Noida, Uttar Pradesh
+                      LKM, Gaur Yamuna City, Yamuna Expressway, Greater Noida, Uttar Pradesh 203201
                     </p>
                   </div>
                 </div>
@@ -351,7 +354,7 @@ const ContactHero = () => {
               
               {/* Description */}
               <p className="text-gray-300 text-[14px] leading-relaxed mb-8 px-2">
-                Thank you for reaching out. Your project brief has been sent to our corporate inbox. Satyam Kumar and the Vecttor.world strategy team will reach out to you within 24 hours.
+                Thank you for reaching out. Your project brief has been sent to our corporate inbox. Samrat (Satyam) Singh and the Vecttor.world strategy team will reach out to you within 24 hours.
               </p>
 
               {/* Action Button */}
